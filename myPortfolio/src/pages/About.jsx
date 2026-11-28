@@ -2,11 +2,11 @@ export default function About() {
   return (
     <section className="container py-12" aria-labelledby="about-heading">
       <div className="row g-8 align-items-start">
-        <div className="col-12 md:col-4">
+        <div className="col-12 md:col-4 text-center md:text-start">
           <img
             src="/assets/dm.png"
             alt="Dan Musser"
-            className="img-fluid rounded-5 shadow-sm border mb-6"
+            className="img-fluid rounded-5 shadow-sm border mb-6 mx-auto md:mx-0"
             width="300"
             height="300"
           />

@@ -15,13 +15,14 @@ export default function Portfolio() {
 
       <div className="row g-7">
         {portfolioProjects.map(
-          ({ title, description, imgSrc, projectLink }) => (
+          ({ title, description, imgSrc, projectLink, repositoryLink }) => (
             <Project
               key={title}
               title={title}
               description={description}
               imgSrc={imgSrc}
               projectLink={projectLink}
+              repositoryLink={repositoryLink}
             />
           ),
         )}

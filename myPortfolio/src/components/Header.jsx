@@ -19,11 +19,17 @@ function Header() {
           </p>
 
           <div className="d-flex flex-column sm:flex-row justify-content-center gap-3">
-            <Link to="/Portfolio" className="btn-solid theme-primary text-decoration-none">
+            <Link
+              to="/portfolio"
+              className="btn-solid theme-primary text-decoration-none"
+            >
               Explore My Work
             </Link>
 
-            <Link to="/Resume" className="btn-outline theme-primary text-decoration-none">
+            <Link
+              to="/resume"
+              className="btn-outline theme-primary text-decoration-none"
+            >
               View My Resume
             </Link>
           </div>

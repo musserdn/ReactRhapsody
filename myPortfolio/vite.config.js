@@ -1,5 +1,5 @@
-import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
@@ -7,16 +7,20 @@ export default defineConfig({
     preprocessorOptions: {
       scss: {
         silenceDeprecations: [
-          'import',
-          'if-function',
-          'global-builtin',
-          'color-functions'
-        ]
-      }
-    }
+          "import",
+          "if-function",
+          "global-builtin",
+          "color-functions",
+        ],
+      },
+    },
+  },
+  test: {
+    environment: "jsdom",
+    setupFiles: "./src/test/setup.js",
   },
   server: {
     port: 3000,
-    open: true
-  }
+    open: true,
+  },
 });

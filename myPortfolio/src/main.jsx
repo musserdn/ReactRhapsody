@@ -1,5 +1,9 @@
 import ReactDOM from "react-dom/client";
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import {
+  createBrowserRouter,
+  Navigate,
+  RouterProvider,
+} from "react-router-dom";
 import "./styles/main.scss";
 import "bootstrap-icons/font/bootstrap-icons.css";
 
@@ -11,7 +15,7 @@ import Portfolio from "./pages/Portfolio";
 import Resume from "./pages/Resume";
 
 // Define the accessible routes, and which components respond to which URL
-const router = createBrowserRouter([
+export const router = createBrowserRouter([
   {
     path: "/",
     element: <App />,
@@ -22,16 +26,32 @@ const router = createBrowserRouter([
         element: <About />,
       },
       {
-        path: "/Portfolio",
+        path: "portfolio",
         element: <Portfolio />,
       },
       {
-        path: "/Contact",
+        path: "contact",
         element: <Contact />,
       },
       {
-        path: "/Resume",
+        path: "resume",
         element: <Resume />,
+      },
+      {
+        path: "Portfolio",
+        element: <Navigate to="/portfolio" replace />,
+      },
+      {
+        path: "Resume",
+        element: <Navigate to="/resume" replace />,
+      },
+      {
+        path: "Contact",
+        element: <Navigate to="/contact" replace />,
+      },
+      {
+        path: "*",
+        element: <Error isNotFound />,
       },
     ],
   },

@@ -19,7 +19,16 @@ function Footer() {
             aria-label={label}
             title={title}
           >
-            <i className={`${iconClass} fs-2xl`} aria-hidden="true"></i>
+            <i
+              className={`${iconClass} fs-2xl ${
+                title === "LinkedIn"
+                  ? "brand-linkedin"
+                  : title === "GitHub"
+                    ? "brand-github"
+                    : ""
+              }`}
+              aria-hidden="true"
+            ></i>
           </a>
         ))}
       </nav>

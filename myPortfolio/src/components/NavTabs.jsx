@@ -1,37 +1,23 @@
 import { useEffect, useRef } from "react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import NavOverflow from "bootstrap/js/dist/nav-overflow.js";
 import { navigationItems } from "../data/siteData";
 
 function NavTabs() {
   const { pathname } = useLocation();
-  const navigate = useNavigate();
   const navOverflowRef = useRef(null);
 
   useEffect(() => {
     const wrapper = navOverflowRef.current;
+    if (!wrapper) return undefined;
+
     const navOverflow = NavOverflow.getOrCreateInstance(wrapper, {
       threshold: 2,
       moreText: false,
     });
 
-    const handleOverflowNavigation = (event) => {
-      if (!(event.target instanceof Element)) return;
-
-      const link = event.target.closest(".nav-overflow-menu a[href]");
-      if (!link) return;
-
-      event.preventDefault();
-      navigate(link.getAttribute("href"));
-    };
-
-    wrapper.addEventListener("click", handleOverflowNavigation);
-
-    return () => {
-      wrapper.removeEventListener("click", handleOverflowNavigation);
-      navOverflow.dispose();
-    };
-  }, [navigate]);
+    return () => navOverflow.dispose();
+  }, []);
 
   return (
     <nav className="navbar navbar-expand" aria-label="Primary navigation">

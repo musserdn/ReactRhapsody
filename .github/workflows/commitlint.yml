@@ -30,4 +30,5 @@ jobs:
           else
             echo "from=${{ github.event.before }}" >> "$GITHUB_OUTPUT"
           fi
-      - run: npx --prefix myPortfolio commitlint --from "${{ steps.commit-range.outputs.from }}" --to "${{ github.sha }}"
+      - name: Validate commit messages
+        run: npx --prefix myPortfolio commitlint --config myPortfolio/commitlint.config.js --from "${{ steps.commit-range.outputs.from }}" --to "${{ github.sha }}"

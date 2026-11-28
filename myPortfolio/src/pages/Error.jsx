@@ -6,16 +6,12 @@ export default function ErrorPage({ isNotFound: isCatchAllNotFound = false }) {
     isCatchAllNotFound || (isRouteErrorResponse(error) && error.status === 404);
 
   return (
-    <main
-      className="container py-5 text-center"
-      id="main-content"
-      tabIndex="-1"
-    >
+    <section className="container py-5 text-center" aria-labelledby="error-heading">
       <p className="text-uppercase fw-semibold fg-primary mb-2">
         {isNotFound ? "404" : "Error"}
       </p>
 
-      <h1 className="fs-4xl fw-bold mb-3">
+      <h1 id="error-heading" className="fs-4xl fw-bold mb-3">
         {isNotFound ? "Page Not Found" : "Something went wrong"}
       </h1>
 
@@ -48,6 +44,6 @@ export default function ErrorPage({ isNotFound: isCatchAllNotFound = false }) {
           loading="lazy"
         />
       )}
-    </main>
+    </section>
   );
 }

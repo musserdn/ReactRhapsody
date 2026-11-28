@@ -19,7 +19,7 @@ export const router = createBrowserRouter([
   {
     path: "/",
     element: <App />,
-    errorElement: <Error />,
+    errorElement: <main className="container py-5" id="main-content" tabIndex="-1"><Error /></main>,
     children: [
       {
         index: true,

@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import NavTabs from "./components/NavTabs";
 import Header from "./components/Header";
@@ -13,7 +13,6 @@ const pageTitles = {
 
 function App() {
   const location = useLocation();
-  const mainRef = useRef(null);
   const isHomePage = location.pathname === "/";
 
   useEffect(() => {
@@ -28,7 +27,7 @@ function App() {
       </a>
       <NavTabs />
       {isHomePage && <Header />}
-      <main className="app-main" id="main-content" ref={mainRef} tabIndex="-1">
+      <main className="app-main" id="main-content" tabIndex="-1">
         <Outlet />
       </main>
       <Footer />

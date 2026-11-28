@@ -9,14 +9,15 @@ function App() {
     const isHomePage = location.pathname === '/';
 
     return (
-        <>
+        <div className="app-shell">
+            <a className="skip-link" href="#main-content">Skip to content</a>
             <NavTabs />
             {isHomePage && <Header />}
-            <main className="mx-3">
+            <main className="app-main" id="main-content">
                 <Outlet />
             </main>
             <Footer />
-        </>
+        </div>
     );
 }
 

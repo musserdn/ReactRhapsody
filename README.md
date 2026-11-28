@@ -49,15 +49,14 @@ ReactRhapsody serves as more than a portfolio; it is a living, breathing demonst
       - [vite](https://vite.dev/)
   
   ## [License](#license)
-  This project is licensed under the MIT - see the [LICENSE](LICENSE) file for details.
+  See the [LICENSE](LICENSE) file for details.
 
   ## [Badges](#badges)
-  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-  [![Netlify Status](https://api.netlify.com/api/v1/badges/33a69b4f-8c49-44df-a1b9-ed116a0ce6d4/deploy-status)](https://app.netlify.com/sites/reactrhapsody/deploys)
+   [![Netlify Status](https://api.netlify.com/api/v1/badges/33a69b4f-8c49-44df-a1b9-ed116a0ce6d4/deploy-status)](https://app.netlify.com/sites/reactrhapsody/deploys)
 
 
   ## [Tests](#tests)
-   Follow [Usage](#usage) and run application locally. Follow errors for tracing.
+   Run `npm run test` or `npx vitest run --coverage` to run test suite.
   
   ## [Questions](#questions)
-  If you have any questions, please feel free to reach out to me at musserdn@gmail.com or visit my [GitHub Profile](https://github.com/musserdn/).
+  If you have any questions, please feel free to reach out to me via my [GitHub Profile](https://github.com/musserdn/).

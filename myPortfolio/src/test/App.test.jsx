@@ -63,6 +63,25 @@ describe("lowercase application routes", () => {
       "-1",
     );
   });
+
+  it("updates document titles for every canonical route", () => {
+    renderRoute("/");
+    expect(document.title).toBe("Dan Musser | Product Leader");
+
+    renderRoute("/portfolio");
+    expect(document.title).toBe("Projects | Dan Musser");
+
+    renderRoute("/resume");
+    expect(document.title).toBe("Resume | Dan Musser");
+
+    renderRoute("/contact");
+    expect(document.title).toBe("Contact | Dan Musser");
+  });
+
+  it("uses the fallback title for unknown paths", () => {
+    renderRoute("/unknown");
+    expect(document.title).toBe("Page Not Found | Dan Musser");
+  });
 });
 
 describe("project cards", () => {

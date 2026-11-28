@@ -19,10 +19,6 @@ function App() {
   useEffect(() => {
     document.title =
       pageTitles[location.pathname] ?? "Page Not Found | Dan Musser";
-
-    if (mainRef.current) {
-      mainRef.current.focus({ preventScroll: true });
-    }
   }, [location.pathname]);
 
   return (

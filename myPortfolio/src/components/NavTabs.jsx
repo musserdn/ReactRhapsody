@@ -8,13 +8,13 @@ function NavTabs() {
   const navOverflowRef = useRef(null);
 
   useEffect(() => {
-    const wrapper = navOverflowRef.current;
-    if (!wrapper) return undefined;
-
-    const navOverflow = NavOverflow.getOrCreateInstance(wrapper, {
-      threshold: 2,
-      moreText: false,
-    });
+    const navOverflow = NavOverflow.getOrCreateInstance(
+      navOverflowRef.current,
+      {
+        threshold: 2,
+        moreText: false,
+      },
+    );
 
     return () => navOverflow.dispose();
   }, []);

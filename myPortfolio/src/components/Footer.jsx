@@ -2,6 +2,11 @@ import { socialLinks } from "../data/siteData";
 
 const currentYear = new Date().getFullYear();
 
+const brandClasses = {
+  LinkedIn: "brand-linkedin",
+  GitHub: "brand-github",
+};
+
 function Footer() {
   return (
     <footer className="container site-footer text-center py-8 mt-10 border-top">
@@ -20,13 +25,7 @@ function Footer() {
             title={title}
           >
             <i
-              className={`${iconClass} fs-2xl ${
-                title === "LinkedIn"
-                  ? "brand-linkedin"
-                  : title === "GitHub"
-                    ? "brand-github"
-                    : ""
-              }`}
+              className={`${iconClass} fs-2xl ${brandClasses[title]}`}
               aria-hidden="true"
             ></i>
           </a>

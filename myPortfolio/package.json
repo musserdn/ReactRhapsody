@@ -8,6 +8,7 @@
     "start": "vite",
     "build": "vite build",
     "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "lint:commits": "commitlint --from=HEAD~1 --to=HEAD",
     "test": "vitest run",
     "test:watch": "vitest",
     "preview": "vite preview"
@@ -24,6 +25,8 @@
     "sass": "^1.108.2"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@eslint-react/eslint-plugin": "^5.30.7",
     "@eslint/js": "^10.0.1",
     "@testing-library/jest-dom": "^8.0.0",
